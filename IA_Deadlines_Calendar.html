@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IB IA Deadlines — The Doon School 2025–2027</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --forest: #1a3a2a;
+    --gold: #c9a84c;
+    --gold-light: #e8c97a;
+    --cream: #f5f0e8;
+    --parchment: #ede4d3;
+    --ink: #1c1c1c;
+    --muted: #7a7060;
+    --white: #ffffff;
+    --red-accent: #9b2335;
+    --blue-accent: #1e4d7b;
+    --green-accent: #2d6a4f;
+    --purple-accent: #5a3472;
+    --teal-accent: #1a5f6e;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: var(--cream);
+    font-family: 'DM Sans', sans-serif;
+    color: var(--ink);
+    min-height: 100vh;
+  }
+
+  /* ── HEADER ── */
+  .header {
+    background: var(--forest);
+    color: var(--cream);
+    padding: 40px 48px 32px;
+    position: relative;
+    overflow: hidden;
+  }
+  .header::before {
+    content: '';
+    position: absolute;
+    top: -60px; right: -60px;
+    width: 320px; height: 320px;
+    border-radius: 50%;
+    border: 2px solid rgba(201,168,76,0.2);
+  }
+  .header::after {
+    content: '';
+    position: absolute;
+    bottom: -80px; left: 200px;
+    width: 200px; height: 200px;
+    border-radius: 50%;
+    border: 1px solid rgba(201,168,76,0.12);
+  }
+  .school-crest {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 20px;
+  }
+  .crest-icon {
+    width: 52px; height: 52px;
+    border: 2px solid var(--gold);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 22px;
+    color: var(--gold);
+    flex-shrink: 0;
+  }
+  .school-name {
+    font-family: 'Playfair Display', serif;
+    font-size: 13px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--gold);
+    font-weight: 400;
+  }
+  .header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(28px, 5vw, 46px);
+    font-weight: 900;
+    line-height: 1.1;
+    color: var(--white);
+  }
+  .header h1 span { color: var(--gold-light); }
+  .header-sub {
+    margin-top: 10px;
+    font-size: 14px;
+    color: rgba(245,240,232,0.6);
+    font-family: 'DM Mono', monospace;
+    letter-spacing: 1px;
+  }
+  .header-meta {
+    display: flex;
+    gap: 24px;
+    margin-top: 24px;
+    flex-wrap: wrap;
+  }
+  .meta-pill {
+    background: rgba(201,168,76,0.15);
+    border: 1px solid rgba(201,168,76,0.3);
+    color: var(--gold-light);
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-family: 'DM Mono', monospace;
+    letter-spacing: 0.5px;
+  }
+
+  /* ── FILTER BAR ── */
+  .filter-bar {
+    background: var(--parchment);
+    border-bottom: 1px solid rgba(0,0,0,0.08);
+    padding: 16px 48px;
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+  .filter-label {
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: var(--muted);
+    font-weight: 600;
+    margin-right: 4px;
+  }
+  .filter-btn {
+    padding: 6px 14px;
+    border-radius: 6px;
+    border: 1.5px solid transparent;
+    font-size: 12px;
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.18s;
+    background: var(--white);
+    color: var(--ink);
+  }
+  .filter-btn:hover { border-color: var(--forest); color: var(--forest); }
+  .filter-btn.active {
+    background: var(--forest);
+    color: var(--cream);
+    border-color: var(--forest);
+  }
+  .search-wrap {
+    margin-left: auto;
+    position: relative;
+  }
+  .search-wrap input {
+    background: var(--white);
+    border: 1.5px solid rgba(0,0,0,0.12);
+    border-radius: 8px;
+    padding: 7px 14px 7px 34px;
+    font-size: 13px;
+    font-family: 'DM Sans', sans-serif;
+    color: var(--ink);
+    outline: none;
+    width: 200px;
+    transition: border-color 0.18s;
+  }
+  .search-wrap input:focus { border-color: var(--forest); }
+  .search-icon {
+    position: absolute;
+    left: 10px; top: 50%;
+    transform: translateY(-50%);
+    font-size: 14px;
+    color: var(--muted);
+    pointer-events: none;
+  }
+
+  /* ── MAIN CONTENT ── */
+  .content {
+    padding: 40px 48px 60px;
+    max-width: 1400px;
+    margin: 0 auto;
+  }
+
+  /* ── MONTH BLOCK ── */
+  .month-block {
+    margin-bottom: 48px;
+    animation: fadeUp 0.5s ease both;
+  }
+  .month-block:nth-child(1) { animation-delay: 0.05s; }
+  .month-block:nth-child(2) { animation-delay: 0.1s; }
+  .month-block:nth-child(3) { animation-delay: 0.15s; }
+  .month-block:nth-child(4) { animation-delay: 0.2s; }
+  .month-block:nth-child(5) { animation-delay: 0.25s; }
+  .month-block:nth-child(6) { animation-delay: 0.3s; }
+  .month-block:nth-child(7) { animation-delay: 0.35s; }
+
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(16px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+
+  .month-header {
+    display: flex;
+    align-items: baseline;
+    gap: 16px;
+    margin-bottom: 18px;
+  }
+  .month-name {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    font-weight: 900;
+    color: var(--forest);
+  }
+  .month-year {
+    font-family: 'DM Mono', monospace;
+    font-size: 13px;
+    color: var(--muted);
+  }
+  .month-count {
+    background: var(--forest);
+    color: var(--gold);
+    font-size: 11px;
+    font-family: 'DM Mono', monospace;
+    padding: 3px 9px;
+    border-radius: 10px;
+    letter-spacing: 0.5px;
+  }
+  .month-divider {
+    width: 100%;
+    height: 1px;
+    background: linear-gradient(to right, var(--forest), transparent);
+    margin-bottom: 16px;
+    opacity: 0.3;
+  }
+
+  /* ── DEADLINE GRID ── */
+  .deadline-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 14px;
+  }
+
+  .deadline-card {
+    background: var(--white);
+    border-radius: 12px;
+    padding: 18px 20px;
+    display: flex;
+    gap: 16px;
+    border: 1.5px solid rgba(0,0,0,0.06);
+    transition: all 0.2s ease;
+    cursor: default;
+    position: relative;
+    overflow: hidden;
+  }
+  .deadline-card::before {
+    content: '';
+    position: absolute;
+    left: 0; top: 0; bottom: 0;
+    width: 4px;
+    border-radius: 12px 0 0 12px;
+  }
+  .deadline-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+    border-color: rgba(0,0,0,0.12);
+  }
+
+  /* subject colors */
+  .card-biology::before  { background: var(--green-accent); }
+  .card-chemistry::before { background: var(--teal-accent); }
+  .card-physics::before  { background: var(--blue-accent); }
+  .card-math::before     { background: var(--purple-accent); }
+  .card-economics::before { background: #b05c1a; }
+  .card-bm::before       { background: #a0522d; }
+  .card-cs::before       { background: #2c4a7c; }
+  .card-ess::before      { background: #3a7d44; }
+  .card-geography::before { background: #5c7a2d; }
+  .card-history::before  { background: #7a3d2c; }
+  .card-psychology::before { background: #6a3a7a; }
+  .card-music::before    { background: #b8390e; }
+  .card-english::before  { background: #1a5f6e; }
+  .card-hindi::before    { background: #9b2335; }
+  .card-mfl::before      { background: #1a4a6e; }
+  .card-ee::before       { background: #4a2c7a; }
+  .card-tok::before      { background: #7a5c1a; }
+  .card-cas::before      { background: #1a5c3a; }
+  .card-general::before  { background: var(--muted); }
+
+  .date-badge {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-width: 52px;
+    height: 52px;
+    background: var(--cream);
+    border-radius: 10px;
+    flex-shrink: 0;
+  }
+  .date-day {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    font-weight: 900;
+    line-height: 1;
+    color: var(--forest);
+  }
+  .date-wday {
+    font-size: 9px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--muted);
+    font-weight: 600;
+    margin-top: 2px;
+  }
+
+  .card-body { flex: 1; min-width: 0; }
+  .card-subject {
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    font-weight: 700;
+    margin-bottom: 4px;
+  }
+  .card-title {
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--ink);
+    line-height: 1.4;
+  }
+  .card-tag {
+    display: inline-block;
+    margin-top: 8px;
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-size: 10px;
+    font-family: 'DM Mono', monospace;
+    letter-spacing: 0.5px;
+    font-weight: 500;
+  }
+
+  /* ── subject-specific colors for text/tags ── */
+  .card-biology .card-subject, .card-biology .card-tag { color: var(--green-accent); background: rgba(45,106,79,0.08); }
+  .card-chemistry .card-subject, .card-chemistry .card-tag { color: var(--teal-accent); background: rgba(26,95,110,0.08); }
+  .card-physics .card-subject, .card-physics .card-tag { color: var(--blue-accent); background: rgba(30,77,123,0.08); }
+  .card-math .card-subject, .card-math .card-tag { color: var(--purple-accent); background: rgba(90,52,114,0.08); }
+  .card-economics .card-subject, .card-economics .card-tag { color: #b05c1a; background: rgba(176,92,26,0.08); }
+  .card-bm .card-subject, .card-bm .card-tag { color: #a0522d; background: rgba(160,82,45,0.08); }
+  .card-cs .card-subject, .card-cs .card-tag { color: #2c4a7c; background: rgba(44,74,124,0.08); }
+  .card-ess .card-subject, .card-ess .card-tag { color: #3a7d44; background: rgba(58,125,68,0.08); }
+  .card-geography .card-subject, .card-geography .card-tag { color: #5c7a2d; background: rgba(92,122,45,0.08); }
+  .card-history .card-subject, .card-history .card-tag { color: #7a3d2c; background: rgba(122,61,44,0.08); }
+  .card-psychology .card-subject, .card-psychology .card-tag { color: #6a3a7a; background: rgba(106,58,122,0.08); }
+  .card-music .card-subject, .card-music .card-tag { color: #b8390e; background: rgba(184,57,14,0.08); }
+  .card-english .card-subject, .card-english .card-tag { color: #1a5f6e; background: rgba(26,95,110,0.08); }
+  .card-hindi .card-subject, .card-hindi .card-tag { color: var(--red-accent); background: rgba(155,35,53,0.08); }
+  .card-mfl .card-subject, .card-mfl .card-tag { color: #1a4a6e; background: rgba(26,74,110,0.08); }
+  .card-ee .card-subject, .card-ee .card-tag { color: #4a2c7a; background: rgba(74,44,122,0.08); }
+  .card-tok .card-subject, .card-tok .card-tag { color: #7a5c1a; background: rgba(122,92,26,0.08); }
+  .card-cas .card-subject, .card-cas .card-tag { color: #1a5c3a; background: rgba(26,92,58,0.08); }
+  .card-general .card-subject, .card-general .card-tag { color: var(--muted); background: rgba(122,112,96,0.08); }
+
+  /* ── HIDDEN STATE ── */
+  .deadline-card.hidden { display: none; }
+  .month-block.all-hidden { display: none; }
+
+  /* ── LEGEND ── */
+  .legend {
+    display: flex; flex-wrap: wrap; gap: 10px;
+    padding: 20px 48px;
+    background: var(--parchment);
+    border-bottom: 1px solid rgba(0,0,0,0.06);
+  }
+  .legend-item {
+    display: flex; align-items: center; gap: 6px;
+    font-size: 11px; color: var(--muted);
+    font-weight: 500;
+  }
+  .legend-dot {
+    width: 10px; height: 10px;
+    border-radius: 3px;
+    flex-shrink: 0;
+  }
+
+  /* ── FOOTER ── */
+  .footer {
+    background: var(--forest);
+    color: rgba(245,240,232,0.5);
+    text-align: center;
+    padding: 24px 48px;
+    font-size: 12px;
+    font-family: 'DM Mono', monospace;
+    letter-spacing: 0.5px;
+  }
+  .footer strong { color: var(--gold); }
+
+  /* ── EMPTY STATE ── */
+  .no-results {
+    text-align: center;
+    padding: 60px 20px;
+    color: var(--muted);
+    display: none;
+  }
+  .no-results.show { display: block; }
+  .no-results h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 24px; margin-bottom: 8px;
+    color: var(--forest);
+  }
+
+  @media (max-width: 768px) {
+    .header, .content, .legend, .filter-bar { padding-left: 20px; padding-right: 20px; }
+    .deadline-grid { grid-template-columns: 1fr; }
+    .search-wrap { margin-left: 0; width: 100%; }
+    .search-wrap input { width: 100%; }
+    .filter-bar { gap: 8px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header">
+  <div class="school-crest">
+    <div class="crest-icon">⚑</div>
+    <div class="school-name">The Doon School · Dehradun</div>
+  </div>
+  <h1>IB Internal Assessment<br><span>Deadline Calendar</span></h1>
+  <div class="header-sub">ACADEMIC YEAR 2025 – 2027 · COHORT SC</div>
+  <div class="header-meta">
+    <span class="meta-pill">📚 IB Diploma Programme</span>
+    <span class="meta-pill">🗓 July 2025 – February 2027</span>
+    <span class="meta-pill">📋 All Subjects</span>
+  </div>
+</header>
+
+<!-- LEGEND -->
+<div class="legend" id="legend"></div>
+
+<!-- FILTER BAR -->
+<div class="filter-bar">
+  <span class="filter-label">Filter:</span>
+  <button class="filter-btn active" data-filter="all" onclick="setFilter(this,'all')">All</button>
+  <button class="filter-btn" data-filter="sciences" onclick="setFilter(this,'sciences')">Sciences</button>
+  <button class="filter-btn" data-filter="humanities" onclick="setFilter(this,'humanities')">Humanities</button>
+  <button class="filter-btn" data-filter="languages" onclick="setFilter(this,'languages')">Languages</button>
+  <button class="filter-btn" data-filter="core" onclick="setFilter(this,'core')">Core (EE/TOK/CAS)</button>
+  <button class="filter-btn" data-filter="math" onclick="setFilter(this,'math')">Math</button>
+  <div class="search-wrap">
+    <span class="search-icon">🔍</span>
+    <input type="text" placeholder="Search deadlines..." oninput="searchCards(this.value)" />
+  </div>
+</div>
+
+<!-- MAIN -->
+<main class="content" id="main-content"></main>
+<div class="no-results" id="no-results">
+  <h3>No deadlines found</h3>
+  <p>Try a different search or filter.</p>
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <strong>The Doon School</strong> · IB Diploma Programme · SC Cohort 2025–2027 · All deadlines subject to change by IBDP Coordinator
+</footer>
+
+<script>
+// ── DATA ──────────────────────────────────────────────────────────────
+const data = [
+  // JULY 2025
+  { month:"July", year:2025, day:7,  subject:"Economics", text:"IA 1 – Final Submission", cat:"humanities", type:"Final" },
+  { month:"July", year:2025, day:8,  subject:"Biology",   text:"IA – First Review", cat:"sciences", type:"Review" },
+  { month:"July", year:2025, day:11, subject:"Math",      text:"IA – First Draft", cat:"math", type:"Draft" },
+  { month:"July", year:2025, day:13, subject:"CAS",       text:"2nd Interview Begins", cat:"core", type:"CAS" },
+  { month:"July", year:2025, day:14, subject:"ESS",       text:"IA – First Review", cat:"sciences", type:"Review" },
+  { month:"July", year:2025, day:24, subject:"Computer Science", text:"IA – First Draft", cat:"humanities", type:"Draft" },
+  { month:"July", year:2025, day:25, subject:"EE",        text:"Mandatory Check-in Session (1000 words submitted)", cat:"core", type:"Checkpoint" },
+  { month:"July", year:2025, day:27, subject:"CAS",       text:"2nd Interview Ends", cat:"core", type:"CAS" },
+  { month:"July", year:2025, day:28, subject:"Business Management", text:"IA – Draft Submission", cat:"humanities", type:"Draft" },
+  { month:"July", year:2025, day:30, subject:"Chemistry", text:"IA – First Review", cat:"sciences", type:"Review" },
+
+  // AUGUST 2025
+  { month:"August", year:2025, day:2,  subject:"EE",         text:"May '25 Final Essay Begins", cat:"core", type:"EE" },
+  { month:"August", year:2025, day:4,  subject:"Psychology", text:"IA – Submission", cat:"humanities", type:"Draft" },
+  { month:"August", year:2025, day:4,  subject:"Geography",  text:"IA – First Draft", cat:"humanities", type:"Draft" },
+  { month:"August", year:2025, day:7,  subject:"EE",         text:"3200-word Submission to Supervisor", cat:"core", type:"EE" },
+  { month:"August", year:2025, day:15, subject:"Physics",    text:"IA – First Review", cat:"sciences", type:"Review" },
+  { month:"August", year:2025, day:16, subject:"EE",         text:"EE Feedback to Students", cat:"core", type:"EE" },
+  { month:"August", year:2025, day:17, subject:"TOK",        text:"Essay Titles Decided", cat:"core", type:"TOK" },
+  { month:"August", year:2025, day:24, subject:"Economics",  text:"IA – Draft 2 Submission", cat:"humanities", type:"Draft" },
+  { month:"August", year:2025, day:30, subject:"Music",      text:"Presenting Music – Composition (6 mins)", cat:"humanities", type:"Final" },
+  { month:"August", year:2025, day:30, subject:"Psychology", text:"IA – Final Submission", cat:"humanities", type:"Final" },
+  { month:"August", year:2025, day:30, subject:"TOK",        text:"Plan of TOK Essay Submission", cat:"core", type:"TOK" },
+  { month:"August", year:2025, day:30, subject:"History",    text:"IA – Draft Submission", cat:"humanities", type:"Draft" },
+
+  // SEPTEMBER 2025
+  { month:"September", year:2025, day:2,  subject:"Business Management", text:"IA – Draft 2 Submission", cat:"humanities", type:"Draft" },
+  { month:"September", year:2025, day:3,  subject:"EE",         text:"EE Presentation & Feedback – Departmentwise (Begins)", cat:"core", type:"EE" },
+  { month:"September", year:2025, day:10, subject:"Psychology", text:"IA – Final Submission", cat:"humanities", type:"Final" },
+  { month:"September", year:2025, day:12, subject:"Economics",  text:"IA 2 – Final Submission", cat:"humanities", type:"Final" },
+  { month:"September", year:2025, day:14, subject:"MFL",        text:"First Mock for MFL IOA", cat:"languages", type:"Mock" },
+  { month:"September", year:2025, day:15, subject:"CAS",        text:"Portfolio Check", cat:"core", type:"CAS" },
+  { month:"September", year:2025, day:15, subject:"Geography",  text:"IA – Final Submission", cat:"humanities", type:"Final" },
+  { month:"September", year:2025, day:15, subject:"History",    text:"IA – Final Submission", cat:"humanities", type:"Final" },
+  { month:"September", year:2025, day:30, subject:"TOK",        text:"Essay – First Draft", cat:"core", type:"TOK" },
+
+  // OCTOBER 2025
+  { month:"October", year:2025, day:1,  subject:"Hindi A",  text:"Mock IO Hindi A – Begins", cat:"languages", type:"Mock" },
+  { month:"October", year:2025, day:1,  subject:"Hindi B",  text:"Mock IO Hindi B – Begins", cat:"languages", type:"Mock" },
+  { month:"October", year:2025, day:4,  subject:"English",  text:"Practice IO English (over 3 days)", cat:"languages", type:"Mock" },
+
+  // NOVEMBER 2025
+  { month:"November", year:2025, day:1,  subject:"Business Management", text:"IA – Final Submission", cat:"humanities", type:"Final" },
+  { month:"November", year:2025, day:4,  subject:"Computer Science",    text:"IA – 2nd Draft (excl. Criteria D & E)", cat:"humanities", type:"Draft" },
+  { month:"November", year:2025, day:6,  subject:"Economics",  text:"IA 3 – Draft", cat:"humanities", type:"Draft" },
+  { month:"November", year:2025, day:10, subject:"ESS",        text:"IA – Final Submission", cat:"sciences", type:"Final" },
+  { month:"November", year:2025, day:15, subject:"Math",       text:"IA – Final Review", cat:"math", type:"Review" },
+  { month:"November", year:2025, day:19, subject:"English",    text:"Mock IO A – English (over 3 days)", cat:"languages", type:"Mock" },
+  { month:"November", year:2025, day:20, subject:"Music",      text:"Experimenting with Music (Complete)", cat:"humanities", type:"Final" },
+  { month:"November", year:2025, day:20, subject:"English",    text:"2nd Draft of HL Essay (English Lang & Lit HL)", cat:"languages", type:"Draft" },
+
+  // JANUARY 2027
+  { month:"January", year:2027, day:20, subject:"TOK",        text:"Final TOK Essay Submission", cat:"core", type:"Final" },
+  { month:"January", year:2027, day:21, subject:"English",    text:"Final IO English Lang & Lit HL/SL – Begins", cat:"languages", type:"Final" },
+  { month:"January", year:2027, day:23, subject:"Physics",    text:"IA – Final Submission", cat:"sciences", type:"Final" },
+  { month:"January", year:2027, day:24, subject:"MFL",        text:"Second Mock for MFL IOA", cat:"languages", type:"Mock" },
+  { month:"January", year:2027, day:24, subject:"Economics",  text:"IA 3 – Final Submission", cat:"humanities", type:"Final" },
+  { month:"January", year:2027, day:27, subject:"Hindi A",    text:"Second Mock IO Hindi A – Begins", cat:"languages", type:"Mock" },
+  { month:"January", year:2027, day:27, subject:"Hindi B",    text:"Second Mock IO Hindi B – Begins", cat:"languages", type:"Mock" },
+  { month:"January", year:2027, day:28, subject:"Math",       text:"IA – Final Submission", cat:"math", type:"Final" },
+  { month:"January", year:2027, day:28, subject:"Biology",    text:"IA – Final Submission", cat:"sciences", type:"Final" },
+  { month:"January", year:2027, day:29, subject:"Hindi A",    text:"Second Mock IO Hindi A – Ends", cat:"languages", type:"Mock" },
+  { month:"January", year:2027, day:30, subject:"Chemistry",  text:"IA – Final Submission", cat:"sciences", type:"Final" },
+  { month:"January", year:2027, day:31, subject:"EE",         text:"Final Extended Essay Submission", cat:"core", type:"Final" },
+  { month:"January", year:2027, day:31, subject:"Computer Science", text:"IA – Final Submission", cat:"humanities", type:"Final" },
+
+  // FEBRUARY 2027
+  { month:"February", year:2027, day:1,  subject:"TOK",       text:"Final TOK Essay Submission", cat:"core", type:"Final" },
+  { month:"February", year:2027, day:3,  subject:"CAS",       text:"3rd Interview – Begins", cat:"core", type:"CAS" },
+  { month:"February", year:2027, day:7,  subject:"EE",        text:"Viva Voce & Final Reflection on ManageBac", cat:"core", type:"EE" },
+  { month:"February", year:2027, day:14, subject:"Hindi B",   text:"Final IOA Hindi B – Begins", cat:"languages", type:"Final" },
+  { month:"February", year:2027, day:18, subject:"Hindi B",   text:"Final IOA Hindi B – Ends", cat:"languages", type:"Final" },
+  { month:"February", year:2027, day:20, subject:"English",   text:"Final Submission of HL Essay (English Lang & Lit)", cat:"languages", type:"Final" },
+  { month:"February", year:2027, day:20, subject:"EE",        text:"Final EE with Turnitin Report → DPC for IBIS Upload", cat:"core", type:"Final" },
+  { month:"February", year:2027, day:24, subject:"MFL",       text:"Final IOA for French Ab Initio & BSL", cat:"languages", type:"Final" },
+  { month:"February", year:2027, day:25, subject:"MFL",       text:"Final IOA for German Ab Initio", cat:"languages", type:"Final" },
+  { month:"February", year:2027, day:27, subject:"MFL",       text:"Final IOA for Spanish Ab Initio", cat:"languages", type:"Final" },
+  { month:"February", year:2027, day:27, subject:"CAS",       text:"3rd Interview – Ends", cat:"core", type:"CAS" },
+  { month:"February", year:2027, day:27, subject:"Music",     text:"Presenting Music – Performance", cat:"humanities", type:"Final" },
+  { month:"February", year:2027, day:28, subject:"Music",     text:"Music HL – CMM Submission", cat:"humanities", type:"Final" },
+];
+
+// Subject → CSS class
+const subjectClass = {
+  "Biology":"biology","Chemistry":"chemistry","Physics":"physics",
+  "Math":"math","Economics":"economics","Business Management":"bm",
+  "Computer Science":"cs","ESS":"ess","Geography":"geography",
+  "History":"history","Psychology":"psychology","Music":"music",
+  "English":"english","Hindi A":"hindi","Hindi B":"hindi","MFL":"mfl",
+  "EE":"ee","TOK":"tok","CAS":"cas",
+};
+
+// Subject → display color (dot legend)
+const subjectColor = {
+  "Biology":"#2d6a4f","Chemistry":"#1a5f6e","Physics":"#1e4d7b",
+  "Math":"#5a3472","Economics":"#b05c1a","Business Management":"#a0522d",
+  "Computer Science":"#2c4a7c","ESS":"#3a7d44","Geography":"#5c7a2d",
+  "History":"#7a3d2c","Psychology":"#6a3a7a","Music":"#b8390e",
+  "English":"#1a5f6e","Hindi A":"#9b2335","Hindi B":"#9b2335","MFL":"#1a4a6e",
+  "EE":"#4a2c7a","TOK":"#7a5c1a","CAS":"#1a5c3a",
+};
+
+const typeLabels = {
+  "Final":"✔ Final","Draft":"📝 Draft","Review":"🔍 Review",
+  "Checkpoint":"📌 Checkpoint","Mock":"🎯 Mock","CAS":"🌱 CAS",
+  "EE":"📖 EE","TOK":"💡 TOK","Viva":"🎤 Viva"
+};
+
+const days = ["Sun","Mon","Tue","Wed","Thu","Fri","Sat"];
+function dayName(y,m,d) {
+  const months = ["January","February","March","April","May","June",
+                  "July","August","September","October","November","December"];
+  const mi = months.indexOf(m);
+  if (mi < 0) return "";
+  const dt = new Date(y, mi, d);
+  return days[dt.getDay()];
+}
+
+// ── BUILD LEGEND ─────────────────────────────────────────────────────
+function buildLegend() {
+  const subjects = [...new Set(data.map(d => d.subject))];
+  const leg = document.getElementById('legend');
+  subjects.forEach(s => {
+    const item = document.createElement('div');
+    item.className = 'legend-item';
+    item.innerHTML = `<div class="legend-dot" style="background:${subjectColor[s]||'#888'}"></div><span>${s}</span>`;
+    leg.appendChild(item);
+  });
+}
+
+// ── BUILD CALENDAR ───────────────────────────────────────────────────
+function buildCalendar(filter="all", search="") {
+  const months = [...new Set(data.map(d => `${d.month}|${d.year}`))];
+  const main = document.getElementById('main-content');
+  main.innerHTML = '';
+
+  let anyVisible = false;
+
+  months.forEach(mk => {
+    const [mo, yr] = mk.split('|');
+    const items = data.filter(d => d.month === mo && String(d.year) === yr);
+
+    const filtered = items.filter(d => {
+      const matchFilter = filter === "all" ||
+        d.cat === filter ||
+        (filter === "math" && d.subject === "Math");
+      const matchSearch = !search ||
+        d.subject.toLowerCase().includes(search.toLowerCase()) ||
+        d.text.toLowerCase().includes(search.toLowerCase());
+      return matchFilter && matchSearch;
+    });
+
+    if (filtered.length === 0) return;
+    anyVisible = true;
+
+    const block = document.createElement('div');
+    block.className = 'month-block';
+
+    const headerEl = document.createElement('div');
+    headerEl.className = 'month-header';
+    headerEl.innerHTML = `
+      <span class="month-name">${mo}</span>
+      <span class="month-year">${yr}</span>
+      <span class="month-count">${filtered.length} deadline${filtered.length>1?'s':''}</span>`;
+    block.appendChild(headerEl);
+
+    const div = document.createElement('div');
+    div.className = 'month-divider';
+    block.appendChild(div);
+
+    const grid = document.createElement('div');
+    grid.className = 'deadline-grid';
+
+    // Sort by day
+    filtered.sort((a,b) => a.day - b.day).forEach(d => {
+      const cls = subjectClass[d.subject] || 'general';
+      const wday = dayName(d.year, d.month, d.day);
+      const tag = typeLabels[d.type] || d.type;
+      const card = document.createElement('div');
+      card.className = `deadline-card card-${cls}`;
+      card.innerHTML = `
+        <div class="date-badge">
+          <span class="date-day">${d.day}</span>
+          <span class="date-wday">${wday}</span>
+        </div>
+        <div class="card-body">
+          <div class="card-subject">${d.subject}</div>
+          <div class="card-title">${d.text}</div>
+          <span class="card-tag">${tag}</span>
+        </div>`;
+      grid.appendChild(card);
+    });
+
+    block.appendChild(grid);
+    main.appendChild(block);
+  });
+
+  const noRes = document.getElementById('no-results');
+  noRes.classList.toggle('show', !anyVisible);
+}
+
+let currentFilter = 'all';
+let currentSearch = '';
+
+function setFilter(btn, f) {
+  document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  currentFilter = f;
+  buildCalendar(currentFilter, currentSearch);
+}
+
+function searchCards(val) {
+  currentSearch = val;
+  buildCalendar(currentFilter, currentSearch);
+}
+
+buildLegend();
+buildCalendar();
+</script>
+</body>
+</html>
